@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Harshiya Mahajan</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <span class="brand-monogram" aria-hidden="true">HM</span>
+        <span>Harshiya Mahajan</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html" class="active" aria-current="page">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" type="button" class="icon-btn" aria-pressed="false">Dark Mode</button>
+        <button id="menu-toggle" type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header no-print">
+      <div>
+        <h1 class="page-title">Curriculum Vitae / Resume</h1>
+        <p class="page-subtitle">Structured academic and technical profile of Harshiya Mahajan</p>
+      </div>
+      <div>
+        <button type="button" class="btn btn-primary btn-sm js-print-page">Print / Save PDF</button>
+      </div>
+    </div>
+
+    <!-- Resume Header -->
+    <section class="card resume-header-card" aria-label="Candidate Header">
+      <img src="images/profile.jpg" alt="Portrait of Harshiya Mahajan" class="resume-photo">
+      <h2 class="resume-name">Harshiya Mahajan</h2>
+      <ul class="contact-strip">
+        <li>
+          <span>+91 7006637508</span>
+          <button type="button" class="copy-chip" data-copy="+91 7006637508">Copy</button>
+        </li>
+        <li>
+          <a href="mailto:mahajanharshiya64@gmail.com">mahajanharshiya64@gmail.com</a>
+          <button type="button" class="copy-chip" data-copy="mahajanharshiya64@gmail.com">Copy</button>
+        </li>
+        <li><span>LinkedIn</span></li>
+        <li><span>Bengaluru, KA</span></li>
+      </ul>
+    </section>
+
+    <!-- Professional Summary -->
+    <section class="card" aria-labelledby="summary-heading">
+      <h2 id="summary-heading" class="section-heading">Professional Summary</h2>
+      <p>
+        Detail-oriented 2nd-year Computer Science student at <strong>Bangalore Institute of Technology</strong>.
+        Proficient in C, Python, and Java with a strong grasp of Data Structures and OOP. Proven track
+        record in academic projects and technical problem-solving, committed to building efficient
+        and scalable software solutions.
+      </p>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="card" aria-labelledby="skills-heading">
+      <h2 id="skills-heading" class="section-heading">Technical Skills</h2>
+
+      <div class="skills-group">
+        <span class="skills-label">Languages:</span>
+        <div class="badge-list">
+          <span class="badge">C</span>
+          <span class="badge">Python</span>
+          <span class="badge">Java</span>
+          <span class="badge">SQL</span>
+          <span class="badge">HTML (Basic)</span>
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <span class="skills-label">Core Concepts:</span>
+        <div class="badge-list">
+          <span class="badge">Data Structures &amp; Algorithms (DSA)</span>
+          <span class="badge">Object-Oriented Programming</span>
+          <span class="badge">Operating Systems</span>
+        </div>
+      </div>
+
+      <div class="skills-group">
+        <span class="skills-label">Tools:</span>
+        <div class="badge-list">
+          <span class="badge">Git</span>
+          <span class="badge">GitHub</span>
+          <span class="badge">VS Code</span>
+          <span class="badge">Linux Shell</span>
+          <span class="badge">Shell Scripting</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="card" aria-labelledby="education-heading">
+      <h2 id="education-heading" class="section-heading">Education</h2>
+
+      <article class="entry-item">
+        <div class="entry-head">
+          <h3 class="entry-title">Bangalore Institute of Technology</h3>
+          <span class="entry-meta">Bengaluru, KA &bull; 2024 – 2028</span>
+        </div>
+        <p class="entry-sub">B.E. in Computer Science &amp; Engineering</p>
+        <ul class="entry-bullets">
+          <li><strong>Key Coursework:</strong> Data Structures, OOPs in Java, Operating Systems, DBMS.</li>
+        </ul>
+      </article>
+
+      <article class="entry-item">
+        <div class="entry-head">
+          <h3 class="entry-title">S.P. Smart Higher Secondary School</h3>
+          <span class="entry-meta">Jammu, J&amp;K &bull; 2024</span>
+        </div>
+        <p class="entry-sub">Class XII (J&amp;K Board) &ndash; Result: 87.2%</p>
+      </article>
+
+      <article class="entry-item">
+        <div class="entry-head">
+          <h3 class="entry-title">Shangrilla Public School</h3>
+          <span class="entry-meta">Jammu, J&amp;K &bull; 2022</span>
+        </div>
+        <p class="entry-sub">Class X (J&amp;K Board) &ndash; Result: 96.6%</p>
+      </article>
+    </section>
+
+    <!-- Key Projects -->
+    <section class="card" aria-labelledby="projects-heading">
+      <h2 id="projects-heading" class="section-heading">Key Projects</h2>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects by technology">
+        <span style="font-size: 0.88rem; font-weight: 600; color: var(--text-secondary);">Filter by tech:</span>
+        <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+        <button type="button" class="filter-btn" data-filter="python">Python</button>
+        <button type="button" class="filter-btn" data-filter="web">HTML / CSS / JS</button>
+        <button type="button" class="filter-btn" data-filter="docker">Docker / AI</button>
+        <button type="button" class="filter-btn" data-filter="sql">SQL / DBMS</button>
+      </div>
+
+      <article class="entry-item project-card" data-tags="python react docker ai opencv">
+        <div class="entry-head">
+          <h3 class="entry-title">FlatHunter AI</h3>
+          <span class="entry-meta">AI-Powered Rental Platform</span>
+        </div>
+        <div class="project-details">
+          <ul class="entry-bullets">
+            <li>Built an AI tool that recommends flats and PGs by budget, location and preferences and offers neighbourhood insights.</li>
+            <li>Used OpenCV to flag duplicate or potentially fraudulent listings by comparing property photos.</li>
+          </ul>
+          <p class="tech-line">
+            <strong>Technologies:</strong> React.js, Python, Flask, OpenCV, API Gateway, Docker, Docker Compose, Locust
+          </p>
+        </div>
+        <button type="button" class="toggle-details-btn no-print">Hide Details</button>
+      </article>
+
+      <article class="entry-item project-card" data-tags="python web sql dbms html css">
+        <div class="entry-head">
+          <h3 class="entry-title">Lead Management System</h3>
+          <span class="entry-meta">DBMS Mini Project</span>
+        </div>
+        <div class="project-details">
+          <ul class="entry-bullets">
+            <li>Built a web application to store lead details, assign leads to sales representatives and schedule follow-ups.</li>
+            <li>Logged customer interactions to give sales representatives a complete activity history for each lead.</li>
+          </ul>
+          <p class="tech-line">
+            <strong>Technologies:</strong> HTML, CSS, Python, SQL, Database Management System (DBMS)
+          </p>
+        </div>
+        <button type="button" class="toggle-details-btn no-print">Hide Details</button>
+      </article>
+
+      <article class="entry-item project-card" data-tags="web html css javascript vercel">
+        <div class="entry-head">
+          <h3 class="entry-title">Personal Portfolio Website</h3>
+          <span class="entry-meta">Web Development Project</span>
+        </div>
+        <div class="project-details">
+          <ul class="entry-bullets">
+            <li>Built a website showcasing my profile, education, skills, projects, achievements and contact details.</li>
+            <li>Linked my GitHub and LinkedIn profiles so visitors could explore my code and professional experience.</li>
+          </ul>
+          <p class="tech-line">
+            <strong>Technologies:</strong> HTML, CSS, JavaScript, GitHub, Vercel
+          </p>
+        </div>
+        <button type="button" class="toggle-details-btn no-print">Hide Details</button>
+      </article>
+    </section>
+
+    <!-- Activities & Interests -->
+    <section class="card" aria-labelledby="activities-heading">
+      <h2 id="activities-heading" class="section-heading">Activities &amp; Interests</h2>
+      <ul class="entry-bullets" style="margin-left: 1.15rem;">
+        <li><strong>Technical Interests:</strong> Competitive Programming, Open Source Contribution, Technical Literature</li>
+        <li><strong>Hobbies:</strong> Photography, Reading, Creative Content Writing</li>
+      </ul>
+    </section>
+  </main>
+
+  <button id="back-to-top" type="button" class="btn btn-primary btn-sm back-to-top" aria-label="Back to top">Top</button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Harshiya Mahajan &mdash; Resume &amp; Bio-data Portal</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

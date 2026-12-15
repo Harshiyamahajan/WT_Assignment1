@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bio-data | Harshiya Mahajan</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <span class="brand-monogram" aria-hidden="true">HM</span>
+        <span>Harshiya Mahajan</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html" class="active" aria-current="page">Bio-data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" type="button" class="icon-btn" aria-pressed="false">Dark Mode</button>
+        <button id="menu-toggle" type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header no-print">
+      <div>
+        <h1 class="page-title">Personal Bio-data</h1>
+        <p class="page-subtitle">Structured personal, educational, and co-curricular particulars</p>
+      </div>
+      <div>
+        <button type="button" class="btn btn-primary btn-sm js-print-page">Print Bio-data</button>
+      </div>
+    </div>
+
+    <div class="biodata-toolbar no-print">
+      <span style="font-size: 0.9rem; color: var(--text-secondary);">
+        Personal details not included in the attached resume can be filled in directly below and saved in your browser.
+      </span>
+      <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+        <button id="toggle-biodata-edit" type="button" class="btn btn-outline btn-sm">Edit Personal Fields</button>
+        <button id="reset-biodata" type="button" class="btn btn-outline btn-sm">Reset Placeholders</button>
+      </div>
+    </div>
+
+    <div id="biodata-sheet">
+      <!-- Personal Particulars Table -->
+      <section class="card" aria-labelledby="personal-info-heading">
+        <h2 id="personal-info-heading" class="section-heading">Personal Particulars</h2>
+        <div class="biodata-personal-layout">
+          <table class="biodata-table">
+          <tbody>
+            <tr>
+              <th scope="row">Full Name</th>
+              <td>Harshiya Mahajan</td>
+            </tr>
+            <tr>
+              <th scope="row">Date of Birth</th>
+              <td>
+                <span class="editable-field is-placeholder" data-field="dob" data-default="[Enter Date of Birth]">[Enter Date of Birth]</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Gender</th>
+              <td>
+                <span class="editable-field is-placeholder" data-field="gender" data-default="[Enter Gender]">[Enter Gender]</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Father&rsquo;s Name</th>
+              <td>
+                <span class="editable-field is-placeholder" data-field="father" data-default="[Enter Father's Name]">[Enter Father's Name]</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Mother&rsquo;s Name</th>
+              <td>
+                <span class="editable-field is-placeholder" data-field="mother" data-default="[Enter Mother's Name]">[Enter Mother's Name]</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Nationality</th>
+              <td>
+                <span class="editable-field is-placeholder" data-field="nationality" data-default="[Enter Nationality]">[Enter Nationality]</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Languages Known</th>
+              <td>
+                <span class="editable-field is-placeholder" data-field="languages" data-default="[Enter Languages Known]">[Enter Languages Known]</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Contact Number</th>
+              <td>+91 7006637508</td>
+            </tr>
+            <tr>
+              <th scope="row">Email Address</th>
+              <td><a href="mailto:mahajanharshiya64@gmail.com">mahajanharshiya64@gmail.com</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Current City</th>
+              <td>Bengaluru, Karnataka</td>
+            </tr>
+            <tr>
+              <th scope="row">Hometown / Schooling Region</th>
+              <td>Jammu, Jammu &amp; Kashmir</td>
+            </tr>
+            <tr>
+              <th scope="row">Permanent Address</th>
+              <td>
+                <span class="editable-field is-placeholder" data-field="address" data-default="[Enter Permanent Address]">[Enter Permanent Address]</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+          <figure class="biodata-photo-box" style="margin: 0;">
+            <img src="images/profile.jpg" alt="Passport-style photo of Harshiya Mahajan" class="biodata-photo">
+            <figcaption class="biodata-photo-caption">Harshiya Mahajan</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Academic Qualifications Table -->
+      <section class="card" aria-labelledby="academic-heading">
+        <h2 id="academic-heading" class="section-heading">Educational Qualifications</h2>
+        <div style="overflow-x: auto;">
+          <table class="biodata-table academic-table">
+            <thead>
+              <tr>
+                <th scope="col">Qualification</th>
+                <th scope="col">Institution / Board</th>
+                <th scope="col">Location</th>
+                <th scope="col">Year</th>
+                <th scope="col">Result / Focus</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>B.E. in Computer Science &amp; Engineering</td>
+                <td>Bangalore Institute of Technology</td>
+                <td>Bengaluru, KA</td>
+                <td>2024 – 2028</td>
+                <td>2nd-Year Undergraduate (DSA, OOPs in Java, OS, DBMS)</td>
+              </tr>
+              <tr>
+                <td>Class XII (Senior Secondary)</td>
+                <td>S.P. Smart Higher Secondary School (J&amp;K Board)</td>
+                <td>Jammu, J&amp;K</td>
+                <td>2024</td>
+                <td>87.2%</td>
+              </tr>
+              <tr>
+                <td>Class X (Secondary)</td>
+                <td>Shangrilla Public School (J&amp;K Board)</td>
+                <td>Jammu, J&amp;K</td>
+                <td>2022</td>
+                <td>96.6%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Technical Strengths & Personal Interests -->
+      <section class="card" aria-labelledby="skills-interests-heading">
+        <h2 id="skills-interests-heading" class="section-heading">Skills, Technical Interests &amp; Hobbies</h2>
+        <table class="biodata-table">
+          <tbody>
+            <tr>
+              <th scope="row">Programming Languages</th>
+              <td>C, Python, Java, SQL, HTML (Basic)</td>
+            </tr>
+            <tr>
+              <th scope="row">Core CS Concepts</th>
+              <td>Data Structures &amp; Algorithms (DSA), Object-Oriented Programming, Operating Systems</td>
+            </tr>
+            <tr>
+              <th scope="row">Developer Tools</th>
+              <td>Git, GitHub, VS Code, Linux Shell, Shell Scripting</td>
+            </tr>
+            <tr>
+              <th scope="row">Technical Interests</th>
+              <td>Competitive Programming, Open Source Contribution, Technical Literature</td>
+            </tr>
+            <tr>
+              <th scope="row">Hobbies</th>
+              <td>Photography, Reading, Creative Content Writing</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Declaration -->
+      <section class="card" aria-labelledby="declaration-heading">
+        <h2 id="declaration-heading" class="section-heading">Declaration</h2>
+        <div class="declaration-box">
+          <p style="margin: 0;">
+            I hereby declare that the information furnished above is true and accurate to the best
+            of my knowledge and belief.
+          </p>
+        </div>
+        <div class="signature-row">
+          <div>
+            <strong>Place:</strong> Bengaluru, KA<br>
+            <strong>Date:</strong> <span class="editable-field is-placeholder" data-field="decl-date" data-default="[Enter Date]">[Enter Date]</span>
+          </div>
+          <div style="text-align: right;">
+            <strong>Harshiya Mahajan</strong><br>
+            <span style="color: var(--text-muted); font-size: 0.88rem;">Signature</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <button id="back-to-top" type="button" class="btn btn-primary btn-sm back-to-top" aria-label="Back to top">Top</button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Harshiya Mahajan &mdash; Resume &amp; Bio-data Portal</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

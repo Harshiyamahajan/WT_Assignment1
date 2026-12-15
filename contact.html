@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Harshiya Mahajan</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <span class="brand-monogram" aria-hidden="true">HM</span>
+        <span>Harshiya Mahajan</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" type="button" class="icon-btn" aria-pressed="false">Dark Mode</button>
+        <button id="menu-toggle" type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Contact Information</h1>
+        <p class="page-subtitle">Reach out for academic collaborations, internships, or software projects</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <section class="card" aria-labelledby="direct-contact-heading">
+        <h2 id="direct-contact-heading" class="section-heading">Direct Details</h2>
+        <table class="biodata-table">
+          <tbody>
+            <tr>
+              <th scope="row">Name</th>
+              <td>Harshiya Mahajan</td>
+            </tr>
+            <tr>
+              <th scope="row">Phone</th>
+              <td>
+                +91 7006637508
+                <button type="button" class="copy-chip" data-copy="+91 7006637508">Copy</button>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Email</th>
+              <td>
+                <a href="mailto:mahajanharshiya64@gmail.com">mahajanharshiya64@gmail.com</a>
+                <button type="button" class="copy-chip" data-copy="mahajanharshiya64@gmail.com">Copy</button>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Location</th>
+              <td>Bengaluru, Karnataka</td>
+            </tr>
+            <tr>
+              <th scope="row">Institution</th>
+              <td>Bangalore Institute of Technology (B.E. CSE, 2024 – 2028)</td>
+            </tr>
+            <tr>
+              <th scope="row">Profiles</th>
+              <td>LinkedIn &bull; GitHub</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card" aria-labelledby="message-form-heading">
+        <h2 id="message-form-heading" class="section-heading">Send a Message</h2>
+
+        <div id="form-success" class="alert alert-success" role="status"></div>
+        <div id="form-error" class="alert alert-error" role="alert">
+          Please fix the highlighted fields before submitting.
+        </div>
+
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="sender-name">Your Name</label>
+            <input type="text" id="sender-name" name="name" class="form-control" placeholder="e.g., Ananya Sharma" required>
+            <span id="err-name" class="field-error">Please enter at least 2 characters.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="sender-email">Email Address</label>
+            <input type="email" id="sender-email" name="email" class="form-control" placeholder="e.g., name@example.com" required>
+            <span id="err-email" class="field-error">Please enter a valid email address.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="sender-subject">Subject</label>
+            <input type="text" id="sender-subject" name="subject" class="form-control" placeholder="Project inquiry or internship opportunity" required>
+            <span id="err-subject" class="field-error">Please enter a subject (minimum 3 characters).</span>
+          </div>
+
+          <div class="form-group">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="4" class="form-control" placeholder="Write your message here..." required></textarea>
+            <span id="err-message" class="field-error">Please enter a message of at least 10 characters.</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <button id="back-to-top" type="button" class="btn btn-primary btn-sm back-to-top" aria-label="Back to top">Top</button>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Harshiya Mahajan &mdash; Resume &amp; Bio-data Portal</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
